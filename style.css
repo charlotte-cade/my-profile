@@ -1,0 +1,89 @@
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
+
+#photo-de-profil {
+	height: 200px;
+	border-radius: 20px;
+}
+
+body {
+  background-color: #F7F4EF;
+    color: #28505D;
+    text-align: center;
+    font-family: Helvetica, sans-serif;
+    font-size: 17px;
+}
+
+h1, h2, h3 { 
+	 font-family: "Story Script", sans-serif;
+   color: #28505D; 
+ }
+
+h1 {font-size: 50px}
+h2 {font-size: 30px}
+h3 {font-size: 25px}
+
+a {text-decoration: none;
+	 color: #28505D;
+   font-weight: bold;
+}
+a:hover {color: #E58C8A;}
+
+p {color: #28505D}
+
+.intro {
+	background-color: #EEC0C6;
+  padding: 20px;
+  margin: 40px;
+  border-radius: 10px;
+  box-shadow: 0 15px 35px rgba(50, 50, 93, 0.1);
+}
+
+.infos-texte {
+	background-color: #9EC1A3;
+	color: #28505D;
+	margin-bottom: 20px;
+  margin-left: 40px;
+  margin-right: 40px;
+	padding: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+	border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+	}
+
+
+  @media	(max-width: 600px) {
+  	.container { 
+		width: 450px;
+  }
+  }
+  
+.fa-brands {
+  font-size: 40px;
+}
+
+.fa-brands:hover {
+	color: #9EC1A3;
+}
+
+.fa-solid {
+  font-size: 40px;
+}
+
+.fa-solid:hover {
+  color: #9EC1A3;
+}
